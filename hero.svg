@@ -1,0 +1,61 @@
+<svg width="900" height="340" viewBox="0 0 900 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14090a" />
+      <stop offset="55%" stop-color="#260c10" />
+      <stop offset="100%" stop-color="#120708" />
+    </linearGradient>
+
+    
+    <radialGradient id="archGlow" cx="720" cy="170" r="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7f1d1d" stop-opacity="0.55" />
+      <stop offset="65%" stop-color="#3b0d11" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#14090a" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e7c689" />
+      <stop offset="50%" stop-color="#c89d54" />
+      <stop offset="100%" stop-color="#9e7634" />
+    </linearGradient>
+
+    
+    <clipPath id="archClip">
+      <path d="M 635 125 A 85 85 0 0 1 805 125 L 805 290 L 635 290 Z" />
+    </clipPath>
+  </defs>
+
+  
+  <rect x="2" y="2" width="896" height="336" rx="18" fill="url(#bgGrad)" stroke="#3d161b" stroke-width="1.5" />
+  <rect x="12" y="12" width="876" height="316" rx="12" fill="none" stroke="#c89d54" stroke-opacity="0.22" stroke-width="1" />
+
+  
+  <circle cx="720" cy="170" r="170" fill="url(#archGlow)" />
+
+  
+  <path d="M 621 290 L 621 125 A 99 99 0 0 1 819 125 L 819 290" fill="none" stroke="#c89d54" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="2 6" />
+
+  
+  <path d="M 635 125 A 85 85 0 0 1 805 125 L 805 290 L 635 290 Z" fill="#2d0e13" />
+
+  
+  
+
+  
+  <path d="M 635 125 A 85 85 0 0 1 805 125 L 805 290 L 635 290 Z" fill="none" stroke="url(#goldGrad)" stroke-width="2" />
+
+  
+  <text x="58" y="66" fill="#c89d54" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="11" letter-spacing="3.5" opacity="0.9">PORTFOLIO  •  FORTALEZA, BRAZIL</text>
+
+  <text x="56" y="132" fill="#f3e6e3" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="52" font-weight="normal" letter-spacing="0.5">Isabele</text>
+  <text x="56" y="186" fill="url(#goldGrad)" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="48" font-style="italic" letter-spacing="0.5">Aragão</text>
+
+  
+  <line x1="58" y1="212" x2="460" y2="212" stroke="#c89d54" stroke-opacity="0.28" stroke-width="1" />
+
+  <text x="58" y="242" fill="#e6cbbd" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="16" font-weight="bold">Frontend Developer &amp; 2D Game Developer</text>
+  <text x="58" y="270" fill="#b89892" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14" font-style="italic">Computer Science Student at University of Fortaleza (Unifor)</text>
+  <text x="58" y="292" fill="#b89892" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="13" font-style="italic">Crafting interactive web architectures &amp; narrative 2D worlds.</text>
+</svg>
