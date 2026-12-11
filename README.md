@@ -28,34 +28,33 @@
 
 <table>
   <tr>
-    <td width="63%" valign="top">
+    <td width="50%" valign="top">
 
 ### 🇧🇷 Português
 Olá! Sou **Isabele Aragão** (**Isa** / **Inko**), estudante de **Ciência da Computação na Universidade de Fortaleza (Unifor)**, ingressando no **5º semestre**.
 
 Dedico-me ao desenvolvimento de interfaces web modernas e jogos 2D, buscando aliar arquitetura de código limpa, direção de arte e boa experiência de usuário.
 
-* **Formação:** Bacharelado em Ciência da Computação • Unifor (5º Semestre)
-* **Foco Técnico:** Desenvolvimento Front-end & Jogos 2D (Godot Engine)
-* **Áreas de Interesse:** Engenharia de Software, UI/UX Design e Game Design
-* **Localização:** Fortaleza, Ceará • Brasil
-* **Idiomas:** Português (Nativo) • Inglês (Intermediário)
+- **Formação:** Bacharelado em Ciência da Computação • Unifor (5º Semestre)
+- **Foco Técnico:** Desenvolvimento Front-end & Jogos 2D (Godot Engine)
+- **Áreas de Interesse:** Engenharia de Software, UI/UX Design e Game Design
+- **Localização:** Fortaleza, Ceará • Brasil
+- **Idiomas:** Português (Nativo) • Inglês (Intermediário)
 
-<br/>
+    </td>
+    <td width="50%" valign="top">
 
 ### 🇺🇸 English
 Hello! I'm **Isabele Aragão** (**Isa** / **Inko**), a **Computer Science student at the University of Fortaleza (Unifor)**, entering my **5th semester**.
 
 I focus on building modern web interfaces and 2D games, combining clean software architecture, visual direction, and intuitive user experiences.
 
-* **Education:** B.Sc. in Computer Science • Unifor (5th Semester)
-* **Core Focus:** Frontend Web Development & 2D Game Development (Godot Engine)
-* **Interests:** Software Engineering, UI/UX Design, and Game Design
-* **Location:** Fortaleza, CE • Brazil
+- **Education:** B.Sc. in Computer Science • Unifor (5th Semester)
+- **Core Focus:** Frontend Web Development & 2D Game Development (Godot Engine)
+- **Interests:** Software Engineering, UI/UX Design, and Game Design
+- **Location:** Fortaleza, CE • Brazil
+- **Languages:** Portuguese (Native) • English (Intermediate)
 
-    </td>
-    <td width="37%" align="center" valign="middle">
-      <img src="./Vivat%20Rex.png" alt="Vivat Rex Aesthetic Moodboard" width="100%" />
     </td>
   </tr>
 </table>
