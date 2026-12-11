@@ -1,0 +1,6 @@
+<svg width="900" height="190" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1.5" y="1.5" width="897" height="187" rx="18" fill="#14090a" stroke="#3d161b" stroke-width="1.5" />
+  <text x="450" y="96" text-anchor="middle" fill="#c89d54" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="48" font-style="italic" letter-spacing="1">Isabele</text>
+  <path d="M 325 112 Q 450 104 575 112" stroke="#c89d54" stroke-width="1.4" fill="none" opacity="0.8" />
+  <text x="450" y="144" text-anchor="middle" fill="#b89892" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14" font-style="italic">Crafting interactive web architectures &amp; narrative 2D worlds.</text>
+</svg>
