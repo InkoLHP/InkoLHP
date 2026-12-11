@@ -1,0 +1,7 @@
+<svg width="900" height="105" viewBox="0 0 900 105" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1.5" y="1.5" width="897" height="102" rx="16" fill="#14090a" stroke="#3d161b" stroke-width="1.5" />
+  <text x="42" y="68" fill="none" stroke="#c89d54" stroke-width="1.4" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="46" font-style="italic">05</text>
+  <text x="135" y="48" fill="#f3e6e3" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="26">Connect</text>
+  <text x="135" y="74" fill="#b89892" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14" font-style="italic">Let's build something worth explaining.</text>
+  <line x1="135" y1="84" x2="855" y2="84" stroke="#3d161b" stroke-width="1" />
+</svg>
