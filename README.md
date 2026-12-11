@@ -1,50 +1,138 @@
-# Hi, I'm Isabele (Isa or Inko) 👋
-
-## 🎞️ About Me
-
-I am a Computer Science student at the University of Fortaleza (Unifor), currently in my fourth semester.
-
----
-
-## 🛠️ Technologies and Languages
-
-### Key Languages and Tools:
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot Engine" />
-</p>
-
-### Languages I speak:
-
-* 🇧🇷 **Portuguese:** Native
-* 🇺🇸 **English:** Intermediate
-
----
-
-## 📊 GitHub Statistics
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:4a0404,100:0d1117&height=210&section=header&text=ISABELE%20(ISA%20/%20INKO)&fontSize=42&fontColor=fda4af&fontAlignY=40&desc=FRONTEND%20DEVELOPER%20%2F%2F%202D%20GAME%20DEV%20%2F%2F%20CS%20STUDENT&descAlignY=63&descSize=14&descColor=f43f5e" width="100%" />
+</div>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.shion.dev/api?username=InkoLHP&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=InkoLHP&layout=compact&theme=dark" alt="Linguagens mais usadas" />
+  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-881337?style=for-the-badge&labelColor=0d1117" alt="System Online" />
+  <img src="https://img.shields.io/badge/FOCUS-FRONTEND%20%26%20GAME%20DEV-991b1b?style=for-the-badge&labelColor=0d1117" alt="Focus" />
+  <img src="https://img.shields.io/badge/LOCATION-FORTALEZA%20%2F%20BR-be123c?style=for-the-badge&labelColor=0d1117" alt="Location" />
+</p>
+
+<p align="center">
+  <code>INKO.SYS // CREATIVE DEVELOPER INTERFACE // v2.0</code><br/>
+  <a href="#-01--about-the-player--sobre-mim">🇧🇷 Português</a> &nbsp;•&nbsp; <a href="#-english-profile">🇺🇸 English</a>
 </p>
 
 ---
 
-## 🤝 Connect with me
+## ◈ 01 / ABOUT ME // SOBRE MIM
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/isabele-arag%C3%A3o-guerra-42b81435a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+### 🇧🇷 Português
+Olá! Eu sou a **Isabele** (pode me chamar de **Isa** ou **Inko**), estudante de **Ciência da Computação na Universidade de Fortaleza (Unifor)** — indo para o **5º semestre**. Gosto de unir código e criatividade, construindo desde interfaces web interativas até mundos e mecânicas para jogos 2D.
+
+Minha jornada envolve **desenvolvimento front-end, programação orientada a objetos, design de interfaces e game dev**. Aqui compartilho meus projetos de game jam, aplicações web, experimentos visuais e minha evolução na computação.
+
+* 🎓 **Formação:** Ciência da Computação • Unifor (5º Semestre)
+* 🎮 **Foco Principal:** Desenvolvimento Web Front-end & Jogos 2D (Godot)
+* 🎲 **Side Quests:** Mestra de RPG de mesa, narrativa interativa e UI/UX criativo
+* 📍 **Base de operações:** Fortaleza, Ceará • Brasil
+* 🗣️ **Idiomas:** Português (Nativo) • Inglês (Intermediário)
+
+<a id="-english-profile"></a>
+### 🇺🇸 English
+Hi! I'm **Isabele** (also known as **Isa** or **Inko**), a **Computer Science student at the University of Fortaleza (Unifor)**, entering my **5th semester**. I enjoy bridging code and creativity — crafting responsive web interfaces and bringing 2D game worlds to life.
+
+* 🎓 **Education:** B.Sc. in Computer Science • Unifor (5th Semester)
+* ⚙️ **Main Focus:** Frontend Web Development & 2D Game Development
+* 🐉 **Interests:** Interactive UI/UX, Game Jams, Storytelling & Worldbuilding
+* 📍 **Location:** Fortaleza, CE • Brazil
+
+---
+
+## ◈ 02 / TECH ARSENAL
+
+<div align="center">
+
+  **LANGUAGES & GAME DEV**
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,godot,py,java,kotlin&theme=dark" alt="Languages and Game Dev" />
   </a>
-  <a href="mailto:isabelearagao102@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  <br/>
+  <sub><code>TYPESCRIPT</code> • <code>JAVASCRIPT</code> • <code>GDSCRIPT / GODOT</code> • <code>PYTHON</code> • <code>JAVA</code> • <code>KOTLIN</code></sub>
+
+  <br/><br/>
+
+  **FRONTEND, BACKEND & TOOLS**
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,tailwind,html,css,supabase,git,github,vscode&theme=dark" alt="Frontend and Tools" />
   </a>
-</p>
+  <br/>
+  <sub><code>REACT</code> • <code>TAILWIND CSS</code> • <code>HTML5</code> • <code>CSS3</code> • <code>SUPABASE</code> • <code>GIT</code> • <code>GITHUB</code> • <code>VS CODE</code></sub>
+
+</div>
+
+<br/>
+
+<details>
+  <summary>▸ <b>Abrir painel de especialidades / View skill breakdown</b></summary>
+  <br/>
+
+  * **Frontend & UI:** Criação de interfaces reativas e componentizadas com **React**, **TypeScript**, **Tailwind CSS**, **HTML5** e **CSS3**.
+  * **2D Game Development:** Desenvolvimento de mecânicas, cenas e sistemas de jogo utilizando **Godot Engine** e **GDScript**.
+  * **Backend & Dados:** Integração com **Supabase**, modelagem de sistemas e desenvolvimento em **Java**, **Python** e **Kotlin**.
+  * **Versionamento & Fluxo:** Controle de versão colaborativo com **Git** e **GitHub**.
+
+</details>
+
+---
+
+## ◈ 03 / SELECTED MISSIONS // PROJETOS EM DESTAQUE
+
+Projetos selecionados publicados neste GitHub. Cada card leva diretamente ao código-fonte.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · Peleja (Game Jam+)</h3>
+      <p><code>Godot Engine</code> · <code>GDScript</code> · <code>2D Game Dev</code></p>
+      <p>Jogo 2D com temática brasileira e protagonista cangaceiro desenvolvido para a <b>Game Jam+</b>, explorando mecânicas de ação, narrativa e estética regional.</p>
+      <a href="https://github.com/InkoLHP">
+        <img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-881337?style=for-the-badge&labelColor=0d1117" alt="Peleja Repo" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Nexus Core Portfolio</h3>
+      <p><code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code></p>
+      <p>Portfólio oficial da equipe <b>Nexus Core</b>, construído com foco em identidade visual moderna, responsividade e experiência de navegação.</p>
+      <a href="https://github.com/InkoLHP">
+        <img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-991b1b?style=for-the-badge&labelColor=0d1117" alt="Nexus Core Repo" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · BibliotecaFAH</h3>
+      <p><code>Web Development</code> · <code>Database</code> · <code>System Design</code></p>
+      <p>Aplicação voltada para organização e gerenciamento de acervo bibliográfico, conectando lógica estruturada a uma interface acessível.</p>
+      <a href="https://github.com/InkoLHP">
+        <img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-be123c?style=for-the-badge&labelColor=0d1117" alt="BibliotecaFAH Repo" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · More Quests in Progress</h3>
+      <p><code>Experiments</code> · <code>UI Prototypes</code> · <code>Unifor</code></p>
+      <p>Novos experimentos em interfaces interativas, sistemas acadêmicos e protótipos de jogos sendo forjados no laboratório.</p>
+      <a href="https://github.com/InkoLHP?tab=repositories">
+        <img src="https://img.shields.io/badge/VIEW_ALL-REPOSITORIES-7f1d1d?style=for-the-badge&labelColor=0d1117" alt="All Repos" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## ◈ 04 / CURRENT OBJECTIVES // QUEST LOG
+
+```bash
+┌─[ inko@unifor ]─[ ~/roadmap/5th-semester ]
+│
+├─ $ ./quest-log --status
+│  [ACTIVE] Aprofundar arquitetura front-end com React & TypeScript
+│  [ACTIVE] Evoluir mecânicas e polimento de jogos 2D na Godot
+│  [ACTIVE] Construir projetos completos e bem documentados no 5º semestre
+│  [NEXT]   Explorar novas integrações full-stack e projetos open source
+│
+└─ $ echo "Creating worlds with code & imagination."
+   Creating worlds with code & imagination.
