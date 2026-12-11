@@ -1,0 +1,27 @@
+<svg width="900" height="225" viewBox="0 0 900 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1.5" y="1.5" width="897" height="222" rx="18" fill="#14090a" stroke="#3d161b" stroke-width="1.5" />
+  <text x="42" y="46" fill="#c89d54" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="11" letter-spacing="3">PROJECT 03</text>
+  <text x="42" y="84" fill="#f3e6e3" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="30">BibliotecaFAH</text>
+  <text x="42" y="114" fill="#b89892" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14">Library catalog and collection management web system, integrating</text>
+  <text x="42" y="134" fill="#b89892" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14">structured database modeling with a clean, accessible user interface.</text>
+
+  <rect x="42" y="164" width="84" height="26" rx="13" fill="#220c10" stroke="#4a151b" />
+  <text x="84" y="181" text-anchor="middle" fill="#e6cbbd" font-family="sans-serif" font-size="11">Web App</text>
+  <rect x="134" y="164" width="90" height="26" rx="13" fill="#220c10" stroke="#4a151b" />
+  <text x="179" y="181" text-anchor="middle" fill="#e6cbbd" font-family="sans-serif" font-size="11">Database</text>
+  <rect x="232" y="164" width="98" height="26" rx="13" fill="#220c10" stroke="#4a151b" />
+  <text x="281" y="181" text-anchor="middle" fill="#e6cbbd" font-family="sans-serif" font-size="11">Architecture</text>
+
+  <rect x="575" y="26" width="285" height="130" rx="12" fill="#1c0b0e" stroke="#2e1014" />
+  <line x1="717" y1="52" x2="717" y2="130" stroke="#c89d54" stroke-opacity="0.4" stroke-dasharray="3 4" />
+  <line x1="645" y1="91" x2="790" y2="91" stroke="#c89d54" stroke-opacity="0.4" stroke-dasharray="3 4" />
+  <circle cx="717" cy="91" r="18" fill="#2b0f14" stroke="#c89d54" stroke-width="1.2" />
+  <text x="717" y="96" text-anchor="middle" fill="#e7c689" font-family="Georgia, serif" font-size="15" font-style="italic">B</text>
+  <circle cx="717" cy="52" r="3.5" fill="#c89d54" /><text x="717" y="42" text-anchor="middle" fill="#b89892" font-family="monospace" font-size="10">Database</text>
+  <circle cx="717" cy="130" r="3.5" fill="#c89d54" /><text x="717" y="145" text-anchor="middle" fill="#b89892" font-family="monospace" font-size="10">catalog</text>
+  <circle cx="645" cy="91" r="3.5" fill="#c89d54" /><text x="615" y="94" text-anchor="middle" fill="#b89892" font-family="monospace" font-size="10">web</text>
+  <circle cx="790" cy="91" r="3.5" fill="#c89d54" /><text x="824" y="94" text-anchor="middle" fill="#b89892" font-family="monospace" font-size="10">system</text>
+
+  <text x="717" y="182" text-anchor="middle" fill="#e7c689" font-family="Georgia, serif" font-size="14" font-style="italic">Library Management</text>
+  <text x="717" y="198" text-anchor="middle" fill="#8c6d68" font-family="sans-serif" font-size="9" letter-spacing="2">VIEW REPOSITORY ↗</text>
+</svg>
